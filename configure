@@ -514,7 +514,7 @@ cat > $test.c <<EOF
 extern int getchar();
 int hello() {return getchar();}
 EOF
-if test $shared -eq 1; then
+if false; then
   echo Checking for shared library support... | tee -a configure.log
   # we must test in two steps (cc then ld), required at least on SunOS 4.x
   if try $CC -c $SFLAGS $test.c &&
